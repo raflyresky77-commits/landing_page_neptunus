@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>SPMB SMK Budi Bakti Ciwidey</title>
+
+  <!-- TAILWIND -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- CONFIG -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bluePrimary: '#2563EB',
+            indigoPrimary: '#4F46E5',
+            darkPrimary: '#111827',
+            lightGrey: '#F3F4F6',
+            greySoft: '#E5E7EB'
+          },
+          fontFamily: {
+            poppins: ['Poppins', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body class="bg-lightGrey font-poppins overflow-x-hidden">
+
+  <!-- NAVBAR -->
+  <nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+
+    <div class="max-w-7xl mx-auto px-5 py-4 flex justify-between items-center">
+
+      <!-- LOGO -->
+      <div class="flex items-center gap-3">
+
+        <img src="WhatsApp Image 2026-05-25 at 13.51.28.jpeg"
+          class="w-12 h-12 rounded-full">
+
+        <div>
+          <h1 class="font-bold text-lg">
+            SMK BUDI BAKTI CIWIDEY
+          </h1>
+
+          <p class="text-sm text-slate-500">
+            Sekolahnya Generasi Berprestasi
+          </p>
+        </div>
+
+      </div>
+
+      <!-- MENU -->
+      <ul class="hidden md:flex gap-8 font-medium text-slate-600">
+        <li><a href="#">Beranda</a></li>
+        <li><a href="#">Jurusan</a></li>
+        <li><a href="#">Prestasi</a></li>
+        <li><a href="#">Fasilitas</a></li>
+        <li><a href="#">Testimoni</a></li>
+        <li><a href="#">Kontak</a></li>
+      </ul>
+
+      <!-- BUTTON -->
+      <button class="hidden md:block bg-bluePrimary hover:bg-indigoPrimary transition text-white px-6 py-3 rounded-xl font-semibold shadow-lg">
+        Daftar Sekarang
+      </button>
+
+      <!-- MOBILE -->
+      <button class="md:hidden">
+        ☰
+      </button>
+
+    </div>
+
+  </nav>
+
+  <!-- HERO -->
+  <section class="pt-36 pb-20">
+
+    <div class="max-w-7xl mx-auto px-5 grid md:grid-cols-2 gap-12 items-center">
+
+      <!-- TEXT -->
+      <div>
+
+        <span class="bg-bluePrimary/10 text-bluePrimary px-4 py-2 rounded-full font-semibold text-sm">
+          PENERIMAAN SISWA BARU
+        </span>
+
+        <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mt-6">
+          SMK BUDI BAKTI
+          <span class="text-bluePrimary block">
+            CIWIDEY
+          </span>
+        </h1>
+
+        <p class="text-slate-600 text-lg mt-6 leading-relaxed">
+          Membentuk generasi unggul, kreatif,
+          profesional dan siap kerja di era digital.
+        </p>
+
+        <div class="flex flex-wrap gap-4 mt-8">
+
+          <button class="bg-bluePrimary hover:bg-indigoPrimary transition text-white px-8 py-4 rounded-xl font-semibold shadow-lg">
+            Daftar Sekarang
+          </button>
+
+          <button class="border-2 border-bluePrimary text-bluePrimary hover:bg-bluePrimary hover:text-white transition px-8 py-4 rounded-xl font-semibold">
+            Download Brosur
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- IMAGE -->
+      <div>
+
+        <img src="WhatsApp Image 2026-05-25 at 14.36.52.jpeg"
+          class="rounded-[30px] shadow-2xl w-full">
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FITUR -->
+  <section class="pb-20">
+
+    <div class="max-w-7xl mx-auto px-5 grid grid-cols-2 md:grid-cols-4 gap-5">
+
+      <div class="bg-white p-6 rounded-3xl shadow-sm">
+        <div class="text-4x1">🏆</div>
+        <h3 class="font-bold mt-4">Sekolah Berkualitas</h3>
+      </div>
+
+      <div class="bg-white p-6 rounded-3xl shadow-sm">
+        <div class="text-4xl">🎓</div>
+        <h3 class="font-bold mt-4">Kompetensi Lengkap</h3>
+      </div>
+
+      <div class="bg-white p-6 rounded-3xl shadow-sm">
+        <div class="text-4xl">💻</div>
+        <h3 class="font-bold mt-4">Fasilitas Modern</h3>
+      </div>
+
+      <div class="bg-white p-6 rounded-3xl shadow-sm">
+        <div class="text-4xl">⭐</div>
+        <h3 class="font-bold mt-4">Prestasi Membanggakan</h3>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- JURUSAN -->
+  <section class="pb-20">
+
+    <div class="max-w-7xl mx-auto px-5">
+
+      <div class="flex justify-between items-center mb-10">
+        <h2 class="text-3xl font-bold">
+          Kompetensi Keahlian
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+
+        <!-- RPL -->
+        <div class="bg-white rounded-3xl p-6 shadow-sm hover:-translate-y-2 transition">
+
+          <div class="w-16 h-16 rounded-2xl bg-indigoPrimary text-white flex items-center justify-center text-2xl mb-5">
+            <img src="WhatsApp Image 2026-05-25 at 13.51.27 (1).jpeg">
+          </div>
+
+          <h3 class="font-bold text-xl">
+            RPL
+          </h3>
+
+          <p class="text-slate-500 mt-2 text-sm">
+            Rekayasa Perangkat Lunak
+          </p>
+
+        </div>
+
+        <!-- BDP -->
+        <div class="bg-white rounded-3xl p-6 shadow-sm hover:-translate-y-2 transition">
+
+          <div class="w-16 h-16 rounded-2xl bg-white text-white flex items-center justify-center text-2xl mb-5">
+            <img src="WhatsApp_Image_2026-05-25_at_13.51.27-removebg-preview.png">
+          </div>
+
+          <h3 class="font-bold text-xl">
+            BDP
+          </h3>
+
+          <p class="text-slate-500 mt-2 text-sm">
+            Bisnis Daring dan Pemasaran
+          </p>
+
+        </div>
+
+        <!-- DKV -->
+        <div class="bg-white rounded-3xl p-6 shadow-sm hover:-translate-y-2 transition">
+
+          <div class="w-16 h-16 rounded-2xl bg-white text-white flex items-center justify-center text-2xl mb-5">
+            <img src="WhatsApp_Image_2026-05-25_at_13.51.27__2_-removebg-preview.png">
+          </div>
+
+          <h3 class="font-bold text-xl">
+            DKV
+          </h3>
+
+          <p class="text-slate-500 mt-2 text-sm">
+            Desain Komunikasi Visual
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- PRESTASI SEKOLAH -->
+<section class="pb-20">
+
+  <div class="max-w-7xl mx-auto px-5">
+
+    <h2 class="text-3xl font-bold mb-10">
+      Prestasi Sekolah
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+
+      <!-- CARD -->
+      <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition">
+
+        <!-- GAMBAR -->
+        <img 
+          src="WhatsApp Image 2026-05-25 at 14.37.53.jpeg"
+          alt="Prestasi Sekolah"
+          class="w-full h-56 object-cover">
+
+        <!-- CONTENT -->
+        <div class="p-6">
+
+          <h3 class="font-bold text-xl">
+            🥇 Juara Karate
+          </h3>
+
+          <p class="text-slate-500 mt-3">
+            Kompetisi Karate Tingkat Kota Bandung.
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- CARD -->
+      <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition">
+
+        <img 
+          src="WhatsApp Image 2026-05-25 at 14.59.02.jpeg"
+          alt="Prestasi Sekolah"
+          class="w-full h-56 object-cover">
+
+        <div class="p-6">
+
+          <h3 class="font-bold text-xl">
+            🎬 Juara Film Pendek
+          </h3>
+
+          <p class="text-slate-500 mt-3">
+            Kompetisi kreatif multimedia tingkat sekolah.
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- CARD -->
+      <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition">
+
+        <img 
+          src="WhatsApp Image 2026-05-25 at 14.54.17.jpeg"
+          alt="Prestasi Sekolah"
+          class="w-full h-56 object-cover">
+
+        <div class="p-6">
+
+          <h3 class="font-bold text-xl">
+            ⚽ Juara Futsal
+          </h3>
+
+          <p class="text-slate-500 mt-3">
+            Kompetisi olahraga antar sekolah se-Jawa Barat.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FASILITAS SEKOLAH -->
+<section class="pb-20">
+
+  <div class="max-w-7xl mx-auto px-5">
+
+    <h2 class="text-3xl font-bold mb-10">
+      Fasilitas Sekolah
+    </h2>
+
+    <div class="grid md:grid-cols-4 gap-5">
+
+      <!-- CARD -->
+      <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition">
+
+        <!-- GAMBAR -->
+        <img 
+          src="WhatsApp Image 2026-05-25 at 15.01.59.jpeg"
+          alt="Lab Komputer"
+          class="w-full h-52 object-cover">
+
+        <div class="p-5 text-center">
+
+          <h3 class="font-bold text-lg">
+            💻 Lab Komputer
+          </h3>
+
+        </div>
+
+      </div>
+
+      <!-- CARD -->
+      <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition">
+
+        <img 
+          src="WhatsApp Image 2026-05-25 at 15.27.39.jpeg"
+          alt="Studio Multimedia"
+          class="w-full h-52 object-cover">
+
+        <div class="p-5 text-center">
+
+          <h3 class="font-bold text-lg">
+            📷 Studio Multimedia
+          </h3>
+
+        </div>
+
+      </div>
+
+      <!-- CARD -->
+      <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition">
+
+        <img 
+          src="Cara Reservasi Perpustakaan Cikini beserta Daftar Keanggotaannya.jpg"
+          alt="Perpustakaan"
+          class="w-full h-52 object-cover">
+
+        <div class="p-5 text-center">
+
+          <h3 class="font-bold text-lg">
+            📚 Perpustakaan
+          </h3>
+
+        </div>
+
+      </div>
+
+      <!-- CARD -->
+      <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition">
+
+        <img 
+          src="WhatsApp Image 2026-05-25 at 15.15.46.jpeg"
+          alt="Lapangan"
+          class="w-full h-52 object-cover">
+
+        <div class="p-5 text-center">
+
+          <h3 class="font-bold text-lg">
+            ⚽ Lapangan Olahraga
+          </h3>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- EKSTRAKURIKULER -->
+<section class="pb-20">
+
+  <div class="max-w-7xl mx-auto px-5">
+
+    <h2 class="text-3xl font-bold mb-10">
+      Ekstrakurikuler
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+
+      <!-- CARD -->
+      <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition">
+
+        <!-- GAMBAR -->
+        <img 
+          src="WhatsApp Image 2026-05-25 at 15.10.51.jpeg"
+          alt="Basket"
+          class="w-full h-56 object-cover">
+
+        <div class="p-6">
+
+          <h3 class="font-bold text-xl">
+            🏀 Basket
+          </h3>
+
+          <p class="text-slate-500 mt-3">
+            Mengembangkan kemampuan olahraga dan teamwork siswa.
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- CARD -->
+      <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition">
+
+        <img 
+          src="WhatsApp Image 2026-05-25 at 15.13.26.jpeg"
+          alt="Paskibra"
+          class="w-full h-56 object-cover">
+
+        <div class="p-6">
+
+          <h3 class="font-bold text-xl">
+            🇮🇩 Paskibra
+          </h3>
+
+          <p class="text-slate-500 mt-3">
+            Melatih kedisiplinan dan kepemimpinan siswa.
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- CARD -->
+      <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition">
+
+        <img 
+          src="WhatsApp Image 2026-05-25 at 15.26.24.jpeg"
+          alt="Desain Grafis"
+          class="w-full h-56 object-cover">
+
+        <div class="p-6">
+
+          <h3 class="font-bold text-xl">
+            🇮🇩 Pramuka
+          </h3>
+
+          <p class="text-slate-500 mt-3">
+            Mengembangkan kedisiplinan dan juga jiwa pramuka
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- TESTIMONI -->
+  <section class="pb-20">
+
+    <div class="max-w-7xl mx-auto px-5">
+
+      <h2 class="text-3xl font-bold mb-10">
+        Testimoni Alumni
+      </h2>
+
+      <div class="grid md:grid-cols-2 gap-6">
+
+        <div class="bg-white p-8 rounded-3xl shadow-sm">
+          <p class="text-slate-600 italic">
+            "Belajar di SMK Budi Bakti sangat membantu saya masuk dunia kerja."
+          </p>
+
+          <h4 class="font-bold mt-5">
+            — Andi, Alumni RPL
+          </h4>
+        </div>
+
+        <div class="bg-white p-8 rounded-3xl shadow-sm">
+          <p class="text-slate-600 italic">
+            "Fasilitas lengkap dan guru sangat profesional."
+          </p>
+
+          <h4 class="font-bold mt-5">
+            — Siti, Alumni DKV
+          </h4>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- REVIEW -->
+  <section class="pb-20">
+
+    <div class="max-w-7xl mx-auto px-5">
+
+      <h2 class="text-3xl font-bold mb-10">
+        Review Siswa
+      </h2>
+
+      <div class="grid md:grid-cols-3 gap-6">
+
+        <div class="bg-white p-6 rounded-3xl shadow-sm">
+          ⭐⭐⭐⭐⭐
+          <p class="mt-4 text-slate-600">
+            "Sekolahnya nyaman dan modern."
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-3xl shadow-sm">
+          ⭐⭐⭐⭐⭐
+          <p class="mt-4 text-slate-600">
+            "Banyak kegiatan seru dan bermanfaat."
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-3xl shadow-sm">
+          ⭐⭐⭐⭐⭐
+          <p class="mt-4 text-slate-600">
+            "Guru ramah dan pembelajaran mudah dipahami."
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- MAP -->
+<section class="pb-20">
+
+  <div class="max-w-7xl mx-auto px-5">
+
+    <h2 class="text-3xl font-bold mb-10">
+      Lokasi Sekolah
+    </h2>
+
+    <div class="rounded-3xl overflow-hidden shadow-xl border border-slate-200">
+
+      <iframe
+        src="https://www.google.com/maps?q=SMK+Budi+Bakti+Ciwidey&output=embed"
+        width="100%"
+        height="450"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- FOOTER -->
+  <footer class="bg-darkPrimary text-white py-10">
+
+    <div class="max-w-7xl mx-auto px-5">
+
+      <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+
+        <div>
+
+          <h2 class="font-bold text-2xl">
+            SMK BUDI BAKTI CIWIDEY
+          </h2>
+
+          <p class="text-slate-400 mt-2">
+            Sekolahnya Generasi Berprestasi
+          </p>
+
+        </div>
+
+        <!-- SOCIAL -->
+        <div class="flex gap-4">
+
+          <div class="w-12 h-12 rounded-xl border border-white/20 flex items-center justify-center">
+            <img src="Instagram Mod APK 244_1.0.19.110 (Unlimited likes, followers)">
+          </div>
+
+          <div class="w-12 h-12 rounded-xl border border-white/20 flex items-center justify-center">
+            <img src="sticker on facebook _ Facebook logo.jpg">
+          </div>
+
+          <div class="w-12 h-12 rounded-xl border border-white/20 flex items-center justify-center">
+            <img src="download (3).jpg">
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+  <!-- HUBUNGI KAMI -->
+<section class="pb-20">
+
+  <div class="max-w-7xl mx-auto px-5">
+
+    <div class="bg-white rounded-3xl p-8 md:p-10 shadow-sm border border-slate-200">
+
+      <!-- TITLE -->
+      <div class="text-center mb-10">
+
+        <h2 class="text-3xl md:text-4xl font-bold">
+          Hubungi Kami
+        </h2>
+
+        <p class="text-slate-500 mt-3">
+          Informasi lebih lanjut mengenai pendaftaran siswa baru
+        </p>
+
+      </div>
+
+      <!-- CONTENT -->
+      <div class="grid md:grid-cols-3 gap-6">
+
+        <!-- CARD -->
+        <div class="bg-lightGrey rounded-2xl p-6 text-center">
+
+          <div class="text-4xl mb-4">
+            📍
+          </div>
+
+          <h3 class="font-bold text-lg">
+            Alamat
+          </h3>
+
+          <p class="text-slate-500 mt-2 text-sm">
+            Jl. Raya Ciwidey, Bandung, Jawa Barat
+          </p>
+
+        </div>
+
+        <!-- CARD -->
+        <div class="bg-lightGrey rounded-2xl p-6 text-center">
+
+          <div class="text-4xl mb-4">
+            📞
+          </div>
+
+          <h3 class="font-bold text-lg">
+            Telepon
+          </h3>
+
+          <p class="text-slate-500 mt-2 text-sm">
+            +62 852-8564-8525
+          </p>
+
+        </div>
+
+        <!-- CARD -->
+        <div class="bg-lightGrey rounded-2xl p-6 text-center">
+
+          <div class="text-4xl mb-4">
+            📧
+          </div>
+
+          <h3 class="font-bold text-lg">
+            Email
+          </h3>
+
+          <p class="text-slate-500 mt-2 text-sm">
+            smkbudibakti@gmail.com
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- BUTTON -->
+      <div class="flex flex-wrap justify-center gap-4 mt-10">
+
+        <!-- WHATSAPP -->
+        <a href="https://wa.me/6285285648525"
+          target="_blank"
+          class="bg-bluePrimary hover:bg-indigoPrimary transition text-white px-8 py-4 rounded-xl font-semibold shadow-lg">
+
+          Hubungi WhatsApp
+
+        </a>
+
+        <!-- INSTAGRAM -->
+        <a href="https://instagram.com"
+          target="_blank"
+          class="border-2 border-bluePrimary text-bluePrimary hover:bg-bluePrimary hover:text-white transition px-8 py-4 rounded-xl font-semibold">
+
+          Instagram
+
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+</body>
+</html>
